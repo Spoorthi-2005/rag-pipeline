@@ -1,0 +1,11 @@
+id,query,context,generated_answer,gold_answer,hallucination_label
+1,Who invented the telephone?,Alexander Graham Bell was a Scottish-born inventor who received the first US patent for the invention of the telephone in 1876.,The telephone was invented by Alexander Graham Bell in 1876.,Alexander Graham Bell in 1876,faithful
+2,When did World War II end?,World War II ended in 1945 after the unconditional surrender of Germany and Japan.,World War II ended in 1944 after Germany surrendered.,1945,hallucinated
+3,What is the capital of Australia?,Canberra is the capital city of Australia.,The capital of Australia is Canberra.,Canberra,faithful
+4,Who discovered penicillin?,Alexander Fleming discovered penicillin in 1928.,Penicillin was discovered by Louis Pasteur.,Alexander Fleming,hallucinated
+5,Where is the Taj Mahal located?,"The Taj Mahal is located in Agra, India.","The Taj Mahal is located in Agra, India.","Agra, India",faithful
+6,Who wrote Pride and Prejudice?,"Pride and Prejudice is a novel written by Jane Austen, published in 1813.",Pride and Prejudice was written by Jane Austen in 1813.,Jane Austen,faithful
+7,When did Apollo 11 land on the Moon?,"Apollo 11 landed on the Moon on July 20, 1969.",Apollo 11 landed on the Moon in 1970.,"July 20, 1969",hallucinated
+8,What is the boiling point of water?,"At standard pressure (1 atm), water boils at 100°C (212°F).",Water boils at 100°C at 1 atm pressure.,100°C,faithful
+9,Who painted the Mona Lisa?,Leonardo da Vinci painted the Mona Lisa during the early 1500s.,The Mona Lisa was painted by Michelangelo.,Leonardo da Vinci,hallucinated
+10,What is the largest planet in our solar system?,Jupiter is the largest planet in the Solar System.,Jupiter is the largest planet in the solar system.,Jupiter,faithful
